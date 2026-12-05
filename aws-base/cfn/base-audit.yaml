@@ -391,7 +391,7 @@ Resources:
               });
           }
       Handler: index.handler
-      Runtime: nodejs22.x
+      Runtime: nodejs26.x
       Timeout: '60'
       Role: !GetAtt [ConfigCustomLambdaExecutionRole, Arn]
   ConfigCustomLambdaExecutionRole:

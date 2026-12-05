@@ -15,7 +15,7 @@ env:
 phases:
   install:
     runtime-versions:
-      python: 3.12
+      python: 3.14
     commands:
       - echo Configuring AWS CLI
       - aws --version
